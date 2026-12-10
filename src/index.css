@@ -1,0 +1,235 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --color-canvas: var(--eie-canvas);
+  --color-surface: var(--eie-surface);
+  --color-surface-alt: var(--eie-surface-alt);
+  --color-surface-hover: var(--eie-surface-hover);
+  --color-rail: var(--eie-rail);
+  --color-rail-hover: var(--eie-rail-hover);
+  --color-rail-border: var(--eie-rail-border);
+  --color-ink: var(--eie-ink);
+  --color-ink-secondary: var(--eie-ink-secondary);
+  --color-ink-muted: var(--eie-ink-muted);
+  --color-line: var(--eie-line);
+  --color-line-strong: var(--eie-line-strong);
+  --color-brand: var(--eie-brand);
+  --color-brand-hover: var(--eie-brand-hover);
+  --color-brand-ink: var(--eie-brand-ink);
+  --color-brand-soft: var(--eie-brand-soft);
+  --color-highlight: var(--eie-highlight);
+}
+
+/* Default Palette: Teal Laboratory (Light) */
+:root,
+:root[data-palette="emerald"] {
+  --eie-canvas: #f5f7f6;
+  --eie-surface: #ffffff;
+  --eie-surface-alt: #eef2f0;
+  --eie-surface-hover: #e6ecea;
+  --eie-rail: #0b1917;
+  --eie-rail-hover: #132623;
+  --eie-rail-border: #1d3531;
+  --eie-ink: #0e1715;
+  --eie-ink-secondary: #42524e;
+  --eie-ink-muted: #63736f;
+  --eie-line: #dce4e1;
+  --eie-line-strong: #c5d1cd;
+  --eie-brand: #0f766e;
+  --eie-brand-hover: #115e59;
+  --eie-brand-ink: #0f766e;
+  --eie-brand-soft: #e6f4f2;
+  --eie-highlight: #d97706;
+}
+
+:root.dark,
+:root.dark[data-palette="emerald"] {
+  --eie-canvas: #0a100f;
+  --eie-surface: #111a18;
+  --eie-surface-alt: #172320;
+  --eie-surface-hover: #1d2c28;
+  --eie-rail: #070c0b;
+  --eie-rail-hover: #121c1a;
+  --eie-rail-border: #1f2e2b;
+  --eie-ink: #eef4f2;
+  --eie-ink-secondary: #b0bfbb;
+  --eie-ink-muted: #7d8e8a;
+  --eie-line: #22302d;
+  --eie-line-strong: #31433f;
+  --eie-brand: #0f766e;
+  --eie-brand-hover: #0d9488;
+  --eie-brand-ink: #2dd4bf;
+  --eie-brand-soft: #132c29;
+  --eie-highlight: #fbbf24;
+}
+
+/* Palette 2: Cobalt Blueprint */
+:root[data-palette="cobalt"] {
+  --eie-canvas: #f6f8fb;
+  --eie-surface: #ffffff;
+  --eie-surface-alt: #edf1f7;
+  --eie-surface-hover: #e4eaf3;
+  --eie-rail: #0b1324;
+  --eie-rail-hover: #142038;
+  --eie-rail-border: #1f2e4d;
+  --eie-ink: #0f172a;
+  --eie-ink-secondary: #475569;
+  --eie-ink-muted: #64748b;
+  --eie-line: #e2e8f0;
+  --eie-line-strong: #cbd5e1;
+  --eie-brand: #1d4ed8;
+  --eie-brand-hover: #1e40af;
+  --eie-brand-ink: #1d4ed8;
+  --eie-brand-soft: #eff6ff;
+  --eie-highlight: #d97706;
+}
+
+:root.dark[data-palette="cobalt"] {
+  --eie-canvas: #090e1a;
+  --eie-surface: #101726;
+  --eie-surface-alt: #172033;
+  --eie-surface-hover: #1e2940;
+  --eie-rail: #060a14;
+  --eie-rail-hover: #111a2e;
+  --eie-rail-border: #1e2b45;
+  --eie-ink: #f1f5f9;
+  --eie-ink-secondary: #aeb9cc;
+  --eie-ink-muted: #7d8ba3;
+  --eie-line: #1f2a40;
+  --eie-line-strong: #2e3d59;
+  --eie-brand: #1d4ed8;
+  --eie-brand-hover: #2563eb;
+  --eie-brand-ink: #60a5fa;
+  --eie-brand-soft: #172546;
+  --eie-highlight: #fbbf24;
+}
+
+/* Palette 3: Copper & Charcoal */
+:root[data-palette="copper"] {
+  --eie-canvas: #f7f7f6;
+  --eie-surface: #ffffff;
+  --eie-surface-alt: #f0efed;
+  --eie-surface-hover: #e7e5e2;
+  --eie-rail: #181615;
+  --eie-rail-hover: #262220;
+  --eie-rail-border: #36312e;
+  --eie-ink: #171514;
+  --eie-ink-secondary: #4d4845;
+  --eie-ink-muted: #6e6864;
+  --eie-line: #e3e0dc;
+  --eie-line-strong: #ccc7c1;
+  --eie-brand: #b45309;
+  --eie-brand-hover: #92400e;
+  --eie-brand-ink: #b45309;
+  --eie-brand-soft: #fef3c7;
+  --eie-highlight: #0f766e;
+}
+
+:root.dark[data-palette="copper"] {
+  --eie-canvas: #11100f;
+  --eie-surface: #191716;
+  --eie-surface-alt: #221f1d;
+  --eie-surface-hover: #2b2724;
+  --eie-rail: #0c0b0a;
+  --eie-rail-hover: #1a1816;
+  --eie-rail-border: #2c2825;
+  --eie-ink: #f4f2f0;
+  --eie-ink-secondary: #bab4af;
+  --eie-ink-muted: #8a837d;
+  --eie-line: #2d2926;
+  --eie-line-strong: #3f3935;
+  --eie-brand: #b45309;
+  --eie-brand-hover: #92400e;
+  --eie-brand-ink: #f59e0b;
+  --eie-brand-soft: #2e1f0e;
+  --eie-highlight: #2dd4bf;
+}
+
+/* Palette 4: Academic Crimson */
+:root[data-palette="crimson"] {
+  --eie-canvas: #f8f7f7;
+  --eie-surface: #ffffff;
+  --eie-surface-alt: #f2eff0;
+  --eie-surface-hover: #eae5e7;
+  --eie-rail: #171013;
+  --eie-rail-hover: #251a1f;
+  --eie-rail-border: #36262d;
+  --eie-ink: #161113;
+  --eie-ink-secondary: #4d4347;
+  --eie-ink-muted: #6e6367;
+  --eie-line: #e4dfe1;
+  --eie-line-strong: #cfc7ca;
+  --eie-brand: #9f1239;
+  --eie-brand-hover: #881337;
+  --eie-brand-ink: #9f1239;
+  --eie-brand-soft: #fff1f2;
+  --eie-highlight: #b45309;
+}
+
+:root.dark[data-palette="crimson"] {
+  --eie-canvas: #100c0e;
+  --eie-surface: #181215;
+  --eie-surface-alt: #21191d;
+  --eie-surface-hover: #2b2126;
+  --eie-rail: #0a0709;
+  --eie-rail-hover: #171114;
+  --eie-rail-border: #2b2025;
+  --eie-ink: #f5f2f3;
+  --eie-ink-secondary: #bfb4b8;
+  --eie-ink-muted: #8e8286;
+  --eie-line: #2d2227;
+  --eie-line-strong: #403138;
+  --eie-brand: #9f1239;
+  --eie-brand-hover: #be123c;
+  --eie-brand-ink: #fb7185;
+  --eie-brand-soft: #33141f;
+  --eie-highlight: #fbbf24;
+}
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', system-ui, -apple-system, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html {
+    font-family: var(--font-sans);
+    color: var(--eie-ink);
+    background-color: var(--eie-canvas);
+    color-scheme: light;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  html.dark {
+    color-scheme: dark;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  code, pre, .font-mono {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
